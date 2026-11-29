@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habilidades | Juan David Yanayaco Sáenz — Portafolio de Analista de Datos</title>
+  <meta name="description" content="Herramientas técnicas en nivel intermedio de Juan David Yanayaco Sáenz: SQL, Excel, Python, Estadística y Power BI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Juan David Yanayaco Sáenz
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-navegacion">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="menu-navegacion" class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav-link active" href="habilidades.html" aria-current="page">Habilidades</a></li>
+          <li><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">02 / Herramientas</span>
+        <h1>Habilidades técnicas</h1>
+        <p class="lead">
+          Herramientas que aplico en nivel intermedio para extraer, limpiar, modelar y visualizar datos en proyectos académicos de análisis de datos.
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Tabla 3. Matriz de herramientas analíticas, aplicación práctica y documentación oficial</caption>
+            <thead>
+              <tr>
+                <th>Herramienta</th>
+                <th>Aplicación práctica</th>
+                <th>Nivel de dominio</th>
+                <th>Referencia técnica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>SQL</strong></td>
+                <td>Consultas relacionales, filtros, uniones (JOIN), subconsultas y agregaciones por grupos.</td>
+                <td><span class="badge-level">Intermedio</span></td>
+                <td><a href="https://www.postgresql.org/docs/current/tutorial-sql-intro.html" target="_blank" rel="noopener noreferrer">Documentación SQL (PostgreSQL)</a></td>
+              </tr>
+              <tr>
+                <td><strong>Excel</strong></td>
+                <td>Limpieza de bases, fórmulas lógicas y de búsqueda, tablas dinámicas y modelado con Power Pivot.</td>
+                <td><span class="badge-level">Intermedio</span></td>
+                <td><a href="https://support.microsoft.com/es-es/excel/power-pivot-overview-and-learning" target="_blank" rel="noopener noreferrer">Guía de Power Pivot (Microsoft)</a></td>
+              </tr>
+              <tr>
+                <td><strong>Python</strong></td>
+                <td>Preparación de conjuntos de datos, limpieza y análisis exploratorio con la librería pandas.</td>
+                <td><span class="badge-level">Intermedio</span></td>
+                <td><a href="https://pandas.pydata.org/docs/getting_started/index.html" target="_blank" rel="noopener noreferrer">Primeros pasos con pandas</a></td>
+              </tr>
+              <tr>
+                <td><strong>Estadística</strong></td>
+                <td>Análisis descriptivo, medidas de dispersión, detección de atípicos e interpretación de resultados.</td>
+                <td><span class="badge-level">Intermedio</span></td>
+                <td><a href="https://www.ibm.com/es-es/think/topics/exploratory-data-analysis" target="_blank" rel="noopener noreferrer">Qué es el EDA (IBM)</a></td>
+              </tr>
+              <tr>
+                <td><strong>Power BI</strong></td>
+                <td>Modelado relacional en estrella, cálculos básicos en DAX y creación de tableros interactivos.</td>
+                <td><span class="badge-level">Intermedio</span></td>
+                <td><a href="https://learn.microsoft.com/es-es/power-bi/fundamentals/power-bi-overview" target="_blank" rel="noopener noreferrer">Qué es Power BI (Microsoft Learn)</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <figure class="figure-box" style="margin-top: 1.75rem;">
+          <img src="assets/img/radar-habilidades.png" alt="Gráfico de barras horizontales con el nivel intermedio de SQL, Excel, Python, Estadística y Power BI" />
+          <figcaption>
+            <strong>Mapa de dominio técnico:</strong> representación visual del nivel intermedio alcanzado en las cinco herramientas principales del perfil.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <span class="eyebrow">Flujo práctico y código reutilizable</span>
+        <h2>Aplicación en un flujo de trabajo real</h2>
+
+        <div class="two-col-equal">
+          <div class="card">
+            <h3>Secuencia habitual de análisis</h3>
+            <ol class="styled-list">
+              <li><strong>Extracción en SQL:</strong> filtro y consolidación de tablas históricas desde bases de datos relacionales.</li>
+              <li><strong>Limpieza en Excel o Python:</strong> tratamiento de nulos, duplicados y tipos de fecha mediante <a href="https://www.ibm.com/es-es/think/topics/etl" target="_blank" rel="noopener noreferrer">ETL</a>.</li>
+              <li><strong>Validación estadística:</strong> verificación de medias, medianas, percentiles y variaciones porcentuales.</li>
+              <li><strong>Visualización en Power BI:</strong> construcción de tableros de <a href="https://www.ibm.com/es-es/think/topics/business-intelligence" target="_blank" rel="noopener noreferrer">Business Intelligence</a> orientados a decisiones.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Buenas prácticas que aplico</h3>
+            <ul class="styled-list">
+              <li>Nombres claros de columnas y variables en minúscula con guion bajo.</li>
+              <li>Control de versiones de scripts y sitios web mediante <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">Git y GitHub</a>.</li>
+              <li>Validación de totales cruzados antes de entregar cualquier reporte o tablero.</li>
+              <li>Documentación breve de supuestos, filtros aplicados y definiciones de cada métrica.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="code-card">
+          <div class="code-header">
+            <span>Ejemplo copiable · Limpieza básica en Python (pandas)</span>
+            <button class="btn-copy" type="button" data-copy-target="codigo-pandas">Copiar código</button>
+          </div>
+          <pre><code id="codigo-pandas">import pandas as pd
+
+df = pd.read_csv("ventas_2026.csv")
+df = df.drop_duplicates().dropna(subset=["fecha", "categoria", "ingresos"])
+df["fecha"] = pd.to_datetime(df["fecha"])
+resumen = df.groupby("categoria", as_index=False)["ingresos"].sum().sort_values("ingresos", ascending=False)
+print(resumen)</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Multimedia</span>
+        <h2>Video de demostración del portafolio</h2>
+        <div class="media-box">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="assets/img/radar-habilidades.png">
+              <source src="assets/media/demo-portafolio.mp4" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Juan David Yanayaco Sáenz · Portafolio de Analista de Datos · Electiva 1: Diseño de Aplicaciones Web (IBERO)</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/juansaenz-data/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="proyectos.html">Ver proyectos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

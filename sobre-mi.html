@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mí | Juan David Yanayaco Sáenz — Portafolio de Analista de Datos</title>
+  <meta name="description" content="Biografía profesional, formación en Ingeniería en Ciencia de Datos en la IBERO e idiomas de Juan David Yanayaco Sáenz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Juan David Yanayaco Sáenz
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-navegacion">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="menu-navegacion" class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link active" href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
+          <li><a class="nav-link" href="habilidades.html">Habilidades</a></li>
+          <li><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">01 / Perfil</span>
+          <h1>Sobre mí</h1>
+          <h2>Los datos como punto de partida.</h2>
+          <p>
+            Soy <strong>Juan David Yanayaco Sáenz</strong>, estudiante de Ingeniería en Ciencia de Datos en la Corporación Universitaria Iberoamericana (IBERO), en búsqueda de mi primera oportunidad profesional como analista de datos junior.
+          </p>
+          <p>
+            Me interesa explorar información estructurada, depurar fuentes de datos mediante procesos
+            <a href="https://www.ibm.com/es-es/think/topics/etl" target="_blank" rel="noopener noreferrer">ETL (Extracción, Transformación y Carga)</a>,
+            identificar patrones estadísticos y comunicar hallazgos de forma clara para equipos técnicos y de negocio.
+          </p>
+          <div class="callout" id="bio-copiable">
+            <strong>Resumen profesional:</strong> Estudiante de Ingeniería en Ciencia de Datos (IBERO) con dominio intermedio de SQL, Excel, Python, Estadística y Power BI, e inglés intermedio para lectura técnica y documentación.
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="habilidades.html">Ver habilidades técnicas</a>
+            <button class="btn-copy" type="button" data-copy-target="bio-copiable">Copiar biografía corta</button>
+          </div>
+        </div>
+
+        <figure class="figure-box">
+          <img src="assets/img/perfil-ciencia-datos.png" alt="Visualización del enfoque analítico de Juan David Yanayaco Sáenz" />
+          <figcaption>
+            <strong>Enfoque de trabajo:</strong> combinación de rigor en limpieza de datos y claridad visual en la entrega de reportes.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <span class="eyebrow">Formación e idiomas</span>
+        <h2>Trayectoria académica y competencias</h2>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Tabla 2. Formación académica, idiomas y enfoque profesional</caption>
+            <thead>
+              <tr>
+                <th>Categoría</th>
+                <th>Detalle</th>
+                <th>Nivel / Estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Pregrado</strong></td>
+                <td>Ingeniería en Ciencia de Datos — Corporación Universitaria Iberoamericana (IBERO)</td>
+                <td><span class="badge-level">En curso</span></td>
+              </tr>
+              <tr>
+                <td><strong>Asignatura destacada</strong></td>
+                <td>Electiva 1: Diseño de Aplicaciones Web (HTML5, CSS3, JavaScript y despliegue en GitHub Pages)</td>
+                <td><span class="badge-level">Aplicado</span></td>
+              </tr>
+              <tr>
+                <td><strong>Español</strong></td>
+                <td>Comunicación oral, redacción técnica y presentación ejecutiva de resultados</td>
+                <td><span class="badge-level">Nativo</span></td>
+              </tr>
+              <tr>
+                <td><strong>Inglés</strong></td>
+                <td>Lectura de documentación oficial (Python, SQL, Power BI) y comunicación técnica básica</td>
+                <td><span class="badge-level">Intermedio</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="two-col-equal">
+          <div class="card">
+            <h3>Cómo abordo un problema de datos</h3>
+            <ol class="styled-list">
+              <li>Defino con claridad la pregunta de negocio y los <a href="https://www.ibm.com/docs/es/business-monitor/8.5.6?topic=models-defining-kpis" target="_blank" rel="noopener noreferrer">KPIs</a> que permiten medirla.</li>
+              <li>Evalúo la calidad de los datos de origen (nulos, duplicados y formatos).</li>
+              <li>Ejecuto el <a href="https://www.ibm.com/es-es/think/topics/exploratory-data-analysis" target="_blank" rel="noopener noreferrer">Análisis Exploratorio de Datos (EDA)</a> con SQL o <a href="https://pandas.pydata.org/docs/getting_started/index.html" target="_blank" rel="noopener noreferrer">pandas</a>.</li>
+              <li>Sintetizo hallazgos y recomendaciones en un tablero o reporte accionable.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Competencias transversales</h3>
+            <ul class="styled-list">
+              <li><strong>Pensamiento analítico:</strong> descomposición de problemas complejos en métricas verificables.</li>
+              <li><strong>Documentación ordenada:</strong> código comentado y consultas reproducibles en <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">GitHub</a>.</li>
+              <li><strong>Comunicación visual:</strong> presentación de resultados sin tecnicismos innecesarios.</li>
+              <li><strong>Aprendizaje continuo:</strong> práctica constante con documentación oficial y casos de estudio.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Multimedia</span>
+        <h2>Resumen en video del portafolio</h2>
+        <div class="media-box">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="assets/img/perfil-ciencia-datos.png">
+              <source src="assets/media/demo-portafolio.mp4" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Juan David Yanayaco Sáenz · Portafolio de Analista de Datos · Electiva 1: Diseño de Aplicaciones Web (IBERO)</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/juansaenz-data/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="proyectos.html">Ver proyectos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

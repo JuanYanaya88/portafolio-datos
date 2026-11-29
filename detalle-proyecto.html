@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalle de proyecto | Juan David Yanayaco Sáenz — Portafolio de Analista de Datos</title>
+  <meta name="description" content="Ficha técnica detallada de cada proyecto de análisis de datos: problema, proceso, código, resultados y métricas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Juan David Yanayaco Sáenz
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-navegacion">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="menu-navegacion" class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav-link" href="habilidades.html">Habilidades</a></li>
+          <li><a class="nav-link active" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="section" id="project-detail-root">
+      <div class="container">
+        <p style="margin-bottom: 0.75rem;">
+          <a href="proyectos.html">← Volver al listado de proyectos</a>
+        </p>
+
+        <div class="project-switcher" role="group" aria-label="Cambiar entre los tres proyectos">
+          <button class="tab-btn active" type="button" data-project-id="1" aria-pressed="true">Proyecto 01 · Ventas</button>
+          <button class="tab-btn" type="button" data-project-id="2" aria-pressed="false">Proyecto 02 · Retención</button>
+          <button class="tab-btn" type="button" data-project-id="3" aria-pressed="false">Proyecto 03 · Inventario</button>
+        </div>
+
+        <span class="eyebrow" id="proj-tag">PROYECTO 01 · INTELIGENCIA DE NEGOCIO</span>
+        <h1 id="proj-title">Análisis de desempeño comercial y margen por categoría</h1>
+        <p class="lead" id="proj-subtitle">
+          Evaluación trimestral de ventas, margen operativo y comportamiento por línea de producto para priorizar decisiones comerciales.
+        </p>
+
+        <div class="two-col" style="margin-top: 1.75rem;">
+          <div>
+            <figure class="figure-box" style="margin-bottom: 1.5rem;">
+              <img id="proj-img" src="assets/img/proyecto-01-ventas.png" alt="Visualización principal del proyecto de análisis de datos" />
+              <figcaption id="proj-caption">
+                Figura 1. Evolución trimestral de ingresos por línea comercial (caso de estudio académico con datos simulados).
+              </figcaption>
+            </figure>
+
+            <article class="card" style="margin-bottom: 1.25rem;">
+              <span class="eyebrow">01 / Problema</span>
+              <h2>Contexto y objetivo del análisis</h2>
+              <p id="proj-problema">
+                Una cadena minorista ficticia presentaba crecimiento en el volumen total de pedidos, pero no tenía visibilidad clara sobre qué categorías aportaban mayor margen neto ni en qué trimestres se concentraba la estacionalidad.
+              </p>
+            </article>
+
+            <article class="card" style="margin-bottom: 1.25rem;">
+              <span class="eyebrow">02 / Proceso</span>
+              <h2>Metodología paso a paso</h2>
+              <p>
+                El flujo combina principios de
+                <a href="https://www.ibm.com/es-es/think/topics/etl" target="_blank" rel="noopener noreferrer">ETL</a>
+                y
+                <a href="https://www.ibm.com/es-es/think/topics/exploratory-data-analysis" target="_blank" rel="noopener noreferrer">Análisis Exploratorio de Datos (EDA)</a>:
+              </p>
+              <ol class="styled-list" id="proj-proceso-list">
+                <li>Extracción y unificación de tablas de ventas, clientes y catálogo mediante consultas SQL.</li>
+                <li>Limpieza de valores nulos, estandarización de fechas y cálculo de margen unitario.</li>
+                <li>Diseño de un modelo relacional en estrella en Power BI con medidas DAX.</li>
+                <li>Validación cruzada de totales entre SQL y Power BI antes de publicar el tablero.</li>
+              </ol>
+
+              <div class="code-card">
+                <div class="code-header">
+                  <span id="proj-code-lang">SQL · Consulta de resumen trimestral</span>
+                  <button class="btn-copy" type="button" data-copy-target="proj-code">Copiar código</button>
+                </div>
+                <pre><code id="proj-code">SELECT trimestre, categoria, ROUND(SUM(ingresos_usd), 2) AS ingresos_totales
+FROM ventas_consolidadas
+GROUP BY trimestre, categoria
+ORDER BY trimestre, ingresos_totales DESC;</code></pre>
+              </div>
+            </article>
+
+            <article class="card">
+              <span class="eyebrow">03 / Resultado</span>
+              <h2>Hallazgos e indicadores clave</h2>
+              <ul class="styled-list" id="proj-resultado-list">
+                <li>Tecnología lideró el crecimiento sostenido al pasar de $128 mil en T1 2025 a $198 mil en T2 2026 (+54,7 %).</li>
+                <li>El cuarto trimestre concentró el pico anual en las tres categorías.</li>
+                <li>Hogar y Oficina mostraron márgenes estables para equilibrar campañas de fin de año.</li>
+              </ul>
+
+              <div class="table-wrap">
+                <table class="data-table">
+                  <caption>Tabla 5. Indicadores principales del caso de estudio (datos simulados)</caption>
+                  <thead>
+                    <tr>
+                      <th>Segmento / Variable</th>
+                      <th>Línea base</th>
+                      <th>Valor final</th>
+                      <th>Variación</th>
+                    </tr>
+                  </thead>
+                  <tbody id="proj-metrics-body">
+                    <tr>
+                      <td><strong>Tecnología</strong></td>
+                      <td>$128k</td>
+                      <td>$198k</td>
+                      <td><span class="badge-level">+54,7 %</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Hogar</strong></td>
+                      <td>$94k</td>
+                      <td>$132k</td>
+                      <td><span class="badge-level">+40,4 %</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Oficina</strong></td>
+                      <td>$62k</td>
+                      <td>$91k</td>
+                      <td><span class="badge-level">+46,8 %</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <!-- Columna lateral: Ficha técnica del proyecto -->
+          <aside class="card card-accent">
+            <span class="eyebrow">Ficha técnica</span>
+            <h2>Ficha del proyecto</h2>
+            <p><strong>Herramientas:</strong><br /><span id="ficha-herramientas">SQL, Power BI, Excel</span></p>
+            <p><strong>Fuente de datos:</strong><br /><span id="ficha-fuente">Conjunto académico simulado (12 400 registros de ventas 2025–2026)</span></p>
+            <p><strong>Tipo de proyecto:</strong><br /><span id="ficha-tipo">Caso de estudio académico · Ingeniería en Ciencia de Datos</span></p>
+            <p><strong>Técnicas aplicadas:</strong><br /><span id="ficha-tecnicas">Consultas SQL, modelado en estrella y visualización de KPIs</span></p>
+
+            <div class="callout" style="font-size: 0.88rem;">
+              <strong>Glosario rápido:</strong> consulta qué son los
+              <a href="https://www.ibm.com/docs/es/business-monitor/8.5.6?topic=models-defining-kpis" target="_blank" rel="noopener noreferrer">KPIs</a>
+              y cómo trabaja
+              <a href="https://learn.microsoft.com/es-es/power-bi/fundamentals/power-bi-overview" target="_blank" rel="noopener noreferrer">Power BI</a>.
+            </div>
+
+            <a class="btn btn-primary" href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer" style="width: 100%; margin-top: 0.5rem;">
+              Ver repositorio en GitHub
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <span class="eyebrow">Multimedia</span>
+        <h2>Video de demostración del portafolio</h2>
+        <div class="media-box">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="assets/img/proyecto-01-ventas.png">
+              <source src="assets/media/demo-portafolio.mp4" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Juan David Yanayaco Sáenz · Portafolio de Analista de Datos · Electiva 1: Diseño de Aplicaciones Web (IBERO)</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/juansaenz-data/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="proyectos.html">Todos los proyectos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

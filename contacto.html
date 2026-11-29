@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Juan David Yanayaco Sáenz — Portafolio de Analista de Datos</title>
+  <meta name="description" content="Canales de contacto profesional de Juan David Yanayaco Sáenz: formulario directo, LinkedIn y GitHub." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Juan David Yanayaco Sáenz
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-navegacion">
+        Menú
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="menu-navegacion" class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="nav-link" href="habilidades.html">Habilidades</a></li>
+          <li><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li><a class="nav-link active" href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">04 / Contacto</span>
+        <h1>Hablemos</h1>
+        <p class="lead">
+          ¿Buscas un perfil junior de análisis de datos o quieres conversar sobre mis proyectos académicos? Escríbeme mediante el formulario o conéctate directamente por LinkedIn y GitHub.
+        </p>
+
+        <div class="two-col" style="margin-top: 1.75rem;">
+          <div class="card">
+            <h2>Formulario de contacto</h2>
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input class="form-control" id="nombre" name="nombre" type="text" placeholder="Ej. Camila Rodríguez" required />
+              </div>
+              <div class="form-group">
+                <label for="correo">Correo electrónico</label>
+                <input class="form-control" id="correo" name="correo" type="email" placeholder="Ej. nombre@empresa.com" required />
+              </div>
+              <div class="form-group">
+                <label for="asunto">Motivo del contacto</label>
+                <select class="form-control" id="asunto" name="asunto">
+                  <option value="oportunidad">Oportunidad laboral o práctica en análisis de datos</option>
+                  <option value="proyecto">Consulta sobre proyectos del portafolio</option>
+                  <option value="academico">Colaboración académica</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntame en qué puedo aportar a tu equipo o proyecto..." required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside class="card card-accent">
+            <span class="eyebrow">Canales directos</span>
+            <h2>También puedes encontrarme en</h2>
+
+            <p>
+              <strong>LinkedIn</strong><br />
+              <a href="https://www.linkedin.com/in/juansaenz-data/" target="_blank" rel="noopener noreferrer">linkedin.com/in/juansaenz-data</a>
+            </p>
+            <button class="btn-copy" type="button" data-copy-text="https://www.linkedin.com/in/juansaenz-data/" style="margin-bottom: 1rem;">
+              Copiar enlace de LinkedIn
+            </button>
+
+            <p>
+              <strong>GitHub</strong><br />
+              <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">github.com/JuanYanaya88</a>
+            </p>
+            <button class="btn-copy" type="button" data-copy-text="https://github.com/JuanYanaya88" style="margin-bottom: 1rem;">
+              Copiar enlace de GitHub
+            </button>
+
+            <div class="callout" style="font-size: 0.9rem;">
+              <strong>Nota técnica:</strong> este sitio está alojado de forma estática en
+              <a href="https://docs.github.com/es/pages" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
+              y utiliza validación de formulario en
+              <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank" rel="noopener noreferrer">HTML5</a>
+              y JavaScript del lado del cliente.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <span class="eyebrow">Proceso de colaboración</span>
+        <h2>Canales, tiempos y forma de trabajo</h2>
+
+        <figure class="figure-box" style="margin-bottom: 1.5rem;">
+          <img src="assets/img/flujo-contacto.png" alt="Diagrama de cuatro pasos sobre cómo trabajo cada requerimiento de análisis de datos" />
+          <figcaption>
+            <strong>Flujo de trabajo:</strong> desde la conversación inicial hasta la entrega de tableros y recomendaciones.
+          </figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Tabla 6. Canales oficiales de contacto y propósito recomendado</caption>
+            <thead>
+              <tr>
+                <th>Canal</th>
+                <th>Uso recomendado</th>
+                <th>Enlace directo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>LinkedIn</strong></td>
+                <td>Procesos de selección, vacantes junior de analista de datos y networking profesional.</td>
+                <td><a href="https://www.linkedin.com/in/juansaenz-data/" target="_blank" rel="noopener noreferrer">Perfil en LinkedIn</a></td>
+              </tr>
+              <tr>
+                <td><strong>GitHub</strong></td>
+                <td>Revisión de repositorios, scripts de análisis y código fuente de este portafolio web.</td>
+                <td><a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">Perfil en GitHub</a></td>
+              </tr>
+              <tr>
+                <td><strong>Formulario web</strong></td>
+                <td>Mensajes rápidos sobre proyectos académicos o consultas generales del sitio.</td>
+                <td><a href="#contact-form">Ir al formulario</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="two-col-equal">
+          <div class="card">
+            <h3>Pasos para iniciar una conversación</h3>
+            <ol class="styled-list">
+              <li>Indica el tipo de rol, práctica o proyecto en el que te gustaría colaborar.</li>
+              <li>Comparte el contexto de los datos o herramientas clave (SQL, Excel, Python o Power BI).</li>
+              <li>Coordinamos una reunión breve por LinkedIn para revisar detalles y disponibilidad.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Áreas en las que puedo aportar</h3>
+            <ul class="styled-list">
+              <li>Limpieza, estructuración y validación de bases de datos en SQL y Excel.</li>
+              <li>Análisis exploratorio en Python con <a href="https://pandas.pydata.org/docs/getting_started/index.html" target="_blank" rel="noopener noreferrer">pandas</a>.</li>
+              <li>Construcción de tableros e informes de indicadores en Power BI.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Multimedia</span>
+        <h2>Video de demostración del portafolio</h2>
+        <div class="media-box">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="assets/img/flujo-contacto.png">
+              <source src="assets/media/demo-portafolio.mp4" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Juan David Yanayaco Sáenz · Portafolio de Analista de Datos · Electiva 1: Diseño de Aplicaciones Web (IBERO)</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/juansaenz-data/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/JuanYanaya88" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="index.html">Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
